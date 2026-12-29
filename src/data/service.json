@@ -1,0 +1,37 @@
+{
+"sources":{
+"byd":["BYD · DM-i service intervals (Cyprus)","https://bydauto.com.cy/wp-content/uploads/2025/06/Service-Intervals-DMi-EN.pdf"],
+"mg":["MG Club Maroc","https://mgclub.ma/topic-30-revision-mg-au-maroc-premiere-visite-a-5-000-km-ou-3-mois-entretien-et-garantie.html"],
+"gwm":["GWM · Haval H6 service schedule (New Zealand)","https://assets.gwmanz.com/f/256395/x/9eed77357a/h6_service_nz_2025.pdf"],
+"chery":["Chery · Capped price service (Australia)","https://cherymotor.com.au/owners/capped-price-service"],
+"jaecoo":["Omoda & Jaecoo · Warranty (South Africa)","https://omodajaecooclearwater.co.za/jaecoo-warranty/"],
+"changan":["Changan · Service (Pakistan)","https://changanstallion.com/service/"],
+"jetour":["Carboost · Jetour maintenance schedule","https://carboost.co/en/blogs/jetour-maintenance-schedule"],
+"leapmotor":["CarExpert · Leapmotor C10 REEV","https://www.carexpert.com.au/car-reviews/2025-leapmotor-c10-reev-review"],
+"peugeot":["Odopass · Plan d'entretien Peugeot","https://www.odopass.fr/blog/plan-entretien-peugeot-carnet-guide-complet"],
+"interval":["JSEM Auto · Intervalles par constructeur","https://jsemauto.com/guides-auto/vidange-voiture-guide/"],
+"general":["AutoActu.ma · Entretien au Maroc 2026","https://autoactu.ma/2026/01/16/guide-entretien-voiture-maroc-2026-depenses/"],
+"time":["BYmyCAR · Durée d'une vidange","https://www.bymycar.fr/webzine/combien-de-temps-dure-une-vidange/"]
+},
+"rules":[
+{"b":"byd","e":["phev"],"km":[15000,15000],"mo":12,"s":"byd"},
+{"b":"denza","e":["phev"],"km":[15000,15000],"mo":12,"s":"byd"},
+{"b":"mg","e":["petrol"],"km":[10000,10000],"mo":6,"s":"mg","ma":true},
+{"b":"mg","e":["hev"],"km":[10000,10000],"mo":12,"s":"mg","ma":true},
+{"b":"gwm","e":["petrol","hev","phev"],"km":[15000,15000],"mo":12,"s":"gwm"},
+{"b":"chery","e":["petrol","hev","phev"],"km":[15000,15000],"mo":12,"s":"chery"},
+{"b":"jaecoo","e":["petrol","hev","phev"],"km":[15000,15000],"mo":12,"s":"jaecoo"},
+{"b":"omoda","e":["petrol","hev"],"km":[10000,15000],"mo":12,"s":"chery"},
+{"b":"changan","e":["petrol","phev"],"km":[15000,15000],"mo":12,"s":"changan"},
+{"b":"deepal","e":["reev","phev"],"km":[15000,15000],"mo":12,"s":"changan"},
+{"b":"jetour","e":["petrol","phev"],"km":[10000,10000],"mo":6,"s":"jetour"},
+{"b":"leapmotor","e":["reev"],"km":[20000,20000],"mo":12,"s":"leapmotor"},
+{"b":"peugeot","e":["petrol"],"km":[15000,30000],"mo":12,"s":"peugeot"},
+{"b":"peugeot","e":["diesel"],"km":[20000,30000],"mo":12,"s":"peugeot"},
+{"b":"peugeot","e":["hev","phev"],"km":[15000,20000],"mo":12,"s":"peugeot"},
+{"b":"renault","e":["petrol"],"km":[30000,30000],"mo":12,"s":"interval"},
+{"b":"volkswagen","e":["petrol","diesel","hev","phev"],"km":[30000,30000],"mo":24,"s":"interval"}
+],
+"general":{"km":[10000,15000],"mo":12,"s":"general","ma":true},
+"cost":[920,2190],"minutes":[30,60]
+}

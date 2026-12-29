@@ -1,0 +1,407 @@
+[
+ {
+  "id": "byd",
+  "n": "BYD",
+  "cn": true,
+  "dist": "Auto Nejma",
+  "site": "https://byd-maroc.com/",
+  "m": {
+   "seagull": "seagull",
+   "seal-5-phev": "byd-seal-5-dm-i",
+   "seal": "seal",
+   "han": "han",
+   "atto-2-phev": "byd-atto-2-dm-i",
+   "atto-3": "atto3",
+   "atto-3-evo": "byd-atto-3-evo",
+   "sealion-5-phev": "byd-sealion-5-dm-i",
+   "sealion-7": "sealion-7",
+   "seal-u-phev": "seal-u-dm-i",
+   "ti-7-phev": "byd-ti7"
+  }
+ },
+ {
+  "id": "chery",
+  "n": "Chery",
+  "cn": true,
+  "dist": "Africa Motors (Auto Hall)",
+  "site": "https://www.chery.ma/",
+  "base": "https://www.chery.ma/modeles-chery/",
+  "m": {
+   "tiggo-3-x": "tiggo-3x",
+   "tiggo-4-cross-hev": "tiggo-4-cross-hev",
+   "tiggo-7-pro-phev": "tiggo-7-pro-phev",
+   "tiggo-8-pro-phev": "tiggo-8-pro-phev",
+   "tiggo-9-phev": "tiggo-9-phev",
+   "arrizo-6": "arizzo-6",
+   "himla": "himla"
+  }
+ },
+ {
+  "id": "geely",
+  "n": "Geely",
+  "cn": true,
+  "dist": "Bamotors",
+  "site": "https://geely.ma/",
+  "base": "https://geely.ma/modeles/",
+  "m": {
+   "ex2": "ex2",
+   "coolray": "coolray",
+   "ex5-phev": "ex5-em-i-plug-in-hybrid",
+   "gx3-pro": "gx3-pro",
+   "cityray": "cityray",
+   "monjaro-phev": "monjaro-em-i",
+   "emgrand": "emgrand",
+   "riddara-rd6-phev": "riddara-rd6"
+  }
+ },
+ {
+  "id": "changan",
+  "n": "Changan",
+  "cn": true,
+  "dist": "Global Sian Motors",
+  "site": "https://changan.ma/",
+  "base": "https://changan.ma/model/",
+  "m": {
+   "cs15": "cs15",
+   "alsvin": "alsvin",
+   "cs35": "cs35",
+   "cs55": "cs55-pro",
+   "cs55-phev": "cs55-phev",
+   "uni-k": "unik"
+  }
+ },
+ {
+  "id": "deepal",
+  "n": "Deepal",
+  "cn": true,
+  "dist": "Global Sian Motors",
+  "site": "https://deepal.ma/",
+  "base": "https://deepal.ma/models/",
+  "m": {
+   "s05": "s05",
+   "s07": "s07",
+   "g318": "g318"
+  }
+ },
+ {
+  "id": "leapmotor",
+  "n": "Leapmotor",
+  "cn": true,
+  "dist": "Stellantis",
+  "site": "https://www.leapmotor.net/fr-ma",
+  "base": "https://www.leapmotor.net/fr-ma/modeles/",
+  "m": {
+   "t03": "t03",
+   "b10": "b10-hybrid",
+   "c10": "c10-hybrid"
+  }
+ },
+ {
+  "id": "gwm",
+  "n": "GWM",
+  "cn": true,
+  "dist": "Tractafric Motors",
+  "site": "https://www.gwm-global.com/",
+  "global": true
+ },
+ {
+  "id": "mg",
+  "n": "MG",
+  "cn": true,
+  "dist": "Jameel Motors",
+  "site": "https://www.mg-maroc.com/",
+  "base": "https://www.mg-maroc.com/models/",
+  "m": {
+   "hs": "mg-hs/",
+   "hs-hev": "mg-hs-hybrid/",
+   "mg3": "mg-3/",
+   "cyberster": "mg-cyberster/",
+   "mg-5": "mg-5/",
+   "zs-hev": "mg-zs-hybrid/",
+   "mg3-hev": "mg-3-hybrid/"
+  }
+ },
+ {
+  "id": "jaecoo",
+  "n": "Jaecoo",
+  "cn": true,
+  "dist": "CFAO Mobility",
+  "site": "https://www.omodajaecoo.com/ma/en/"
+ },
+ {
+  "id": "omoda",
+  "n": "Omoda",
+  "cn": true,
+  "dist": "CFAO Mobility",
+  "site": "https://www.omodajaecoo.com/ma/en/"
+ },
+ {
+  "id": "xpeng",
+  "n": "XPENG",
+  "cn": true,
+  "dist": "Smeia",
+  "site": "https://www.xpengmaroc.com/",
+  "m": {
+   "l03": "l03",
+   "p7": "p7-plus",
+   "g6": "g6",
+   "g9": "g9"
+  }
+ },
+ {
+  "id": "zeekr",
+  "n": "Zeekr",
+  "cn": true,
+  "site": "https://www.zeekrlife.com/fr-ma/",
+  "base": "https://www.zeekrlife.com/fr-ma/models/",
+  "m": {
+   "7x": "7x",
+   "001": "001",
+   "x": "x"
+  }
+ },
+ {
+  "id": "jetour",
+  "n": "Jetour",
+  "cn": true,
+  "dist": "Smeia",
+  "site": "https://jetour-ma.com/",
+  "m": {
+   "dashing": "jetour-jetour-dashing"
+  }
+ },
+ {
+  "id": "denza",
+  "n": "Denza",
+  "cn": true,
+  "dist": "Auto Nejma",
+  "site": "https://denza.ma/",
+  "base": "https://denza.ma/modeles/",
+  "m": {
+   "b5": "b5",
+   "b8": "b8",
+   "z9gt": "z9gt",
+   "z9gt-ev": "z9gt"
+  }
+ },
+ {
+  "id": "avatr",
+  "n": "Avatr",
+  "cn": true,
+  "dist": "Global Luxury Motors",
+  "site": "https://www.avatr.ma/",
+  "base": "https://www.avatr.ma/modeles/",
+  "m": {
+   "07": "avatr-07",
+   "11": "avatr-11",
+   "12": "avatr-12"
+  }
+ },
+ {
+  "id": "exeed",
+  "n": "Exeed",
+  "cn": true,
+  "dist": "M-Automotiv",
+  "site": "https://exeedmaroc.com/"
+ },
+ {
+  "id": "lynk-co",
+  "n": "Lynk & Co",
+  "cn": true,
+  "dist": "LK Automotive",
+  "site": "https://www.lynkco.com/",
+  "global": true
+ },
+ {
+  "id": "soueast",
+  "n": "Soueast",
+  "cn": true,
+  "dist": "M-Automotiv",
+  "site": "https://www.soueast.ma/",
+  "m": {
+   "s05-ice": "s05.html",
+   "s06-ice": "s06.html",
+   "s06-dm": "s06.html",
+   "s07": "s07.html",
+   "s08-dm": "s08.html",
+   "s09": "s09.html"
+  }
+ },
+ {
+  "id": "gac",
+  "n": "GAC",
+  "cn": true,
+  "dist": "M-Automotiv",
+  "site": "https://www.gacgroup.com/fr-ma",
+  "base": "https://www.gacgroup.com/fr-ma/",
+  "m": {
+   "emzoom": "suv/gac-emzoom",
+   "emkoo": "suv/gac-emkoo-hybrid",
+   "s7": "suv/s7-phev",
+   "gn8-phev": "mpv/gac-gn8-phev"
+  }
+ },
+ {
+  "id": "hyptec",
+  "n": "Hyptec",
+  "cn": true,
+  "dist": "M-Automotiv",
+  "site": "https://www.gacgroup.com/fr-ma/suv/hyptec-ht"
+ },
+ {
+  "id": "lepas",
+  "n": "Lepas",
+  "cn": true,
+  "dist": "SuperNova",
+  "site": "https://lepasinternational.com/",
+  "global": true
+ },
+ {
+  "id": "icaur",
+  "n": "iCAUR",
+  "cn": true,
+  "dist": "Auto Hall Luxury Motors",
+  "site": "https://www.autohall.ma/fr",
+  "importer": true
+ },
+ {
+  "id": "dongfeng",
+  "n": "Dongfeng",
+  "cn": true,
+  "dist": "Global Chinese Motors",
+  "site": "https://dongfeng.ma/",
+  "base": "https://dongfeng.ma/vehicule?model=",
+  "m": {
+   "shine": "shine",
+   "mage": "mage",
+   "huge": "huge",
+   "box": "box",
+   "shine-max": "shine-max"
+  }
+ },
+ {
+  "id": "baic",
+  "n": "BAIC",
+  "cn": true,
+  "dist": "Comicom",
+  "site": "https://www.baicmaroc.ma/"
+ },
+ {
+  "id": "jac",
+  "n": "JAC",
+  "cn": true,
+  "dist": "M-Automotiv",
+  "site": "https://jacen.jac.com.cn/",
+  "global": true
+ },
+ {
+  "id": "dfsk",
+  "n": "DFSK",
+  "cn": true,
+  "dist": "Africa Motors (Auto Hall)",
+  "site": "https://www.autohall.ma/fr/marque/dfsk",
+  "base": "https://www.autohall.ma/fr/marque/dfsk/modele/",
+  "m": {
+   "e5": "dfsk-e5"
+  }
+ },
+ {
+  "id": "seres",
+  "n": "Seres",
+  "cn": true,
+  "dist": "Africa Motors (Auto Hall)",
+  "site": "https://en.seres.cn/",
+  "global": true
+ },
+ {
+  "id": "rox",
+  "n": "ROX",
+  "cn": true,
+  "dist": "Concept Store Auto",
+  "site": "https://roxmotors.ma/",
+  "m": {
+   "01": "rox-01/",
+   "adamas": "adamas/"
+  }
+ },
+ {
+  "id": "tesla",
+  "n": "Tesla",
+  "site": "https://www.tesla.com/fr_ma",
+  "base": "https://www.tesla.com/fr_ma/",
+  "m": {
+   "model-y": "modely",
+   "model-3": "model3"
+  }
+ },
+ {
+  "id": "renault",
+  "n": "Renault",
+  "site": "https://www.renault.ma/",
+  "m": {
+   "kardian": "vehicules-particuliers/kardian.html",
+   "clio": "vehicules-hybrides/clio.html",
+   "clio-e-tech": "vehicules-hybrides/nouvelle-clio.html",
+   "5-e-tech": "vehicules-electriques/renault-5-e-tech-electrique.html",
+   "captur-e-tech": "vehicules-hybrides/captur-hybrid.html",
+   "megane-sedan": "vehicules-particuliers/megane-sedan.html",
+   "megane-e-tech": "vehicules-electriques/megane-e-tech-electrique.html",
+   "arkana": "vehicules-hybrides/arkana.html",
+   "austral": "vehicules-hybrides/renault-austral-2025.html",
+   "boreal": "vehicules-hybrides/boreal.html",
+   "boreal-e-tech": "vehicules-hybrides/boreal.html",
+   "rafale": "vehicules-hybrides/rafale.html"
+  }
+ },
+ {
+  "id": "peugeot",
+  "n": "Peugeot",
+  "site": "https://www.peugeot.ma/",
+  "base": "https://www.peugeot.ma/nos-modeles/",
+  "m": {
+   "208": "new-208.html",
+   "2008": "peugeot-2008.html",
+   "308": "nouvelle-peugeot-308.html",
+   "408": "peugeot-408/hybride.html",
+   "3008": "new-peugeot-3008.html",
+   "5008": "nouveau-peugeot-5008/hybrid.html"
+  }
+ },
+ {
+  "id": "dacia",
+  "n": "Dacia",
+  "site": "https://www.dacia.ma/",
+  "base": "https://www.dacia.ma/",
+  "m": {
+   "spring": "gamme-electrique-et-hybride/spring.html",
+   "sandero-streetway": "notre-gamme/sandero-citadine.html",
+   "sandero-stepway": "notre-gamme/sandero-stepway-crossover.html",
+   "logan": "notre-gamme/logan-berline.html",
+   "jogger": "notre-gamme/nouveau-jogger.html",
+   "jogger-hev": "notre-gamme/nouveau-jogger.html",
+   "duster": "notre-gamme/suv-duster.html",
+   "bigster": "notre-gamme/bigster.html",
+   "bigster-hev": "notre-gamme/bigster.html"
+  }
+ },
+ {
+  "id": "volkswagen",
+  "n": "Volkswagen",
+  "site": "https://www.volkswagen.ma/"
+ },
+ {
+  "id": "audi",
+  "n": "Audi",
+  "site": "https://www.audi.ma/"
+ },
+ {
+  "id": "mercedes",
+  "n": "Mercedes-Benz",
+  "site": "https://www.mercedes-benz.ma/"
+ },
+ {
+  "id": "ford",
+  "n": "Ford",
+  "site": "https://fr.ford.ma/"
+ }
+]

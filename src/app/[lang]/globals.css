@@ -1,0 +1,78 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-alexandria), system-ui, sans-serif;
+  --color-ink: #15171a;
+  --color-steel: #5a6168;
+  --color-line: #dcdedf;
+  --color-mist: #f2f3f3;
+  --color-red: #c4161c;
+  --color-red-deep: #9d0f14;
+  --color-night: #101214;
+  --ease-out-soft: cubic-bezier(0.22, 0.8, 0.3, 1);
+}
+
+@layer base {
+  html { scroll-padding-top: 5rem; -webkit-text-size-adjust: 100%; }
+  body { background: #fff; color: var(--color-ink); overflow-x: clip; }
+  h1, h2, h3 { text-wrap: balance; letter-spacing: -0.02em; }
+  [dir="rtl"] :is(h1, h2, h3) { letter-spacing: 0; }
+  p { text-wrap: pretty; }
+  :focus-visible { outline: 3px solid var(--color-red); outline-offset: 2px; border-radius: 4px; }
+  button, select, [type="range"] { cursor: pointer; }
+}
+
+@layer components {
+  .wrap { width: 100%; max-width: 80rem; margin-inline: auto; padding-inline: clamp(1rem, 4vw, 2.5rem); }
+  .band { padding-block: clamp(3rem, 7vw, 6rem); }
+  .h1 { font-size: clamp(2rem, 1.4rem + 2.6vw, 3.5rem); line-height: 1.08; font-weight: 600; }
+  .h2 { font-size: clamp(1.6rem, 1.25rem + 1.5vw, 2.5rem); line-height: 1.14; font-weight: 600; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 3rem; padding: 0.6rem 1.4rem; border-radius: 6px; font-weight: 500; text-align: center; transition: background-color 0.2s, color 0.2s, border-color 0.2s; }
+  .btn-red { background: var(--color-red); color: #fff; }
+  .btn-red:hover { background: var(--color-red-deep); }
+  .btn-line { border: 1px solid currentColor; }
+  .btn-line:hover { background: var(--color-ink); border-color: var(--color-ink); color: #fff; }
+  .btn-glass { background: rgb(255 255 255 / 0.94); color: var(--color-ink); }
+  .btn-glass:hover { background: #fff; }
+  .more { display: inline-flex; min-height: 2.75rem; align-items: center; font-weight: 500; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.35em; }
+  .more:hover { color: var(--color-red); }
+  .field { width: 100%; min-height: 3rem; padding: 0.5rem 0.9rem; border: 1px solid #a9aeb2; border-radius: 6px; background: #fff; font-size: 1rem; }
+  .num { font-variant-numeric: tabular-nums; }
+}
+
+/* Photos sit on a plain tone until they arrive, so nothing jumps. */
+.shot { position: relative; overflow: hidden; background: var(--color-mist); }
+.shot > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+.card .shot > img { transition: transform 0.7s var(--ease-out-soft); }
+@media (hover: hover) { .card:hover .shot > img { transform: scale(1.045); } }
+
+/* Hero: a native scroll-snap carousel, so it works before any script loads. */
+.hero { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; }
+.hero::-webkit-scrollbar { display: none; }
+.hero > * { flex: 0 0 100%; scroll-snap-align: start; scroll-snap-stop: always; }
+
+.bar { height: 0.7rem; border-radius: 0 3px 3px 0; min-width: 3px; background: #aab0b5; transition: width 0.6s var(--ease-out-soft); }
+[dir="rtl"] .bar { border-radius: 3px 0 0 3px; }
+.bar.best { background: var(--color-red); }
+
+@media (prefers-reduced-motion: no-preference) {
+  .hero { scroll-behavior: smooth; }
+  /* Reveal on scroll without JavaScript, only where the browser can do it. */
+  @supports (animation-timeline: view()) {
+    .rise { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 45%; }
+    .bars-in .bar { animation: grow linear both; animation-timeline: view(); animation-range: entry 10% cover 28%; transform-origin: left; }
+    [dir="rtl"] .bars-in .bar { transform-origin: right; }
+    .drift > img { animation: drift linear both; animation-timeline: view(inline); }
+  }
+}
+@keyframes rise { from { opacity: 0.15; transform: translateY(28px); } }
+@keyframes grow { from { transform: scaleX(0); } }
+@keyframes drift { from { transform: scale(1.12) translateX(4%); } to { transform: scale(1.12) translateX(-4%); } }
+
+::view-transition-group(.morph) { animation-duration: 420ms; animation-timing-function: cubic-bezier(0.22, 0.8, 0.3, 1); }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: 180ms; }
+@media (prefers-reduced-motion: reduce) {
+  ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
+  .bar, .btn, .card .shot > img { transition: none; }
+}
